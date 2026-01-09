@@ -1,7 +1,7 @@
 package com.ldgen.design_patterns.creatation.singleton;
 
 /**
- * 饿汉式 - 双重检查锁
+ * 懒汉式 - 双重检查锁
  */
 public class Singleton {
     //私有构造方法
@@ -9,7 +9,7 @@ public class Singleton {
     }
 
     //在成员位置创建该类的对象
-    private static volatile Singleton instance = new Singleton();
+    private static volatile Singleton instance;
 
     //对外提供静态方法
     public static Singleton getInstance() {
