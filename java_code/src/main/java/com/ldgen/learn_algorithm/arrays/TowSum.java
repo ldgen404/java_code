@@ -1,11 +1,22 @@
 package com.ldgen.learn_algorithm.arrays;
 
+import java.util.HashMap;
+
+/**
+ * 题目：
+ * 给定一个整数数组 nums 和一个目标值 target，请你在该数组中找出和为目标值的那 两个 整数，并返回他们的数组下标。
+ */
 public class TowSum {
 
     public int[] twoSum1(int[] nums , int target) {
         int n = nums.length;
+        HashMap<Integer, Integer> map = new HashMap<>();
         for(int i =0;i<n;i++){
-
+            int thatNum = target - nums[i];
+            if(map.containsKey(thatNum) && map.get(thatNum)!= i){
+                return new int[]{i,map.get(thatNum)};
+            }
+            map.get(nums[i]);
         }
         return null;
     }
