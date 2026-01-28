@@ -49,9 +49,10 @@ public class NextPermutation {
     }
 
     public static void main(String[] args) {
-        int[] nums = {1, 3, 2};
+        int[] nums = {1,3,8,7,6,2};
         NextPermutation permutation = new NextPermutation();
 
+        permutation.nextPermutation1(nums);
         permutation.nextPermutation1(nums);
         for ( int num: nums )
             System.out.print(num + "\t");}
